@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#120a08"/>
+      <stop offset="1" stop-color="#2a120c"/>
+    </linearGradient>
+    <radialGradient id="g1"><stop offset="0" stop-color="#f97316" stop-opacity=".75"/><stop offset="1" stop-color="#f97316" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2"><stop offset="0" stop-color="#e11d48" stop-opacity=".75"/><stop offset="1" stop-color="#e11d48" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g3"><stop offset="0" stop-color="#eab308" stop-opacity=".6"/><stop offset="1" stop-color="#eab308" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#c2a99a" fill-opacity=".18"/></pattern>
+    <linearGradient id="title" x1="0" x2="1"><stop offset="0" stop-color="#fff1e0"/><stop offset=".45" stop-color="#fb923c"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+    <clipPath id="r"><rect width="1200" height="340" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <circle cx="200" cy="90" r="260" fill="url(#g1)"><animate attributeName="cx" values="200;300;200" dur="14s" repeatCount="indefinite"/></circle>
+    <circle cx="1000" cy="160" r="240" fill="url(#g2)"><animate attributeName="cy" values="160;80;160" dur="17s" repeatCount="indefinite"/></circle>
+    <circle cx="620" cy="360" r="230" fill="url(#g3)"><animate attributeName="cx" values="620;520;620" dur="20s" repeatCount="indefinite"/></circle>
+    <rect width="1200" height="340" fill="url(#dots)"/>
+    <!-- node network -->
+    <g stroke-width="1.2" fill="none">
+      <path d="M70 60 L180 120 L120 230 L260 280 M180 120 L300 70" stroke="#fb923c" stroke-opacity=".35"/>
+      <path d="M940 50 L1060 110 L1130 60 M1060 110 L1010 230 L1140 280" stroke="#f472b6" stroke-opacity=".35"/>
+      <path d="M840 290 L930 250 L1010 230" stroke="#facc15" stroke-opacity=".35"/>
+      <path d="M300 70 L380 40" stroke="#facc15" stroke-opacity=".3"/>
+    </g>
+    <g>
+      <circle cx="70" cy="60" r="3.5" fill="#fb923c"><animate attributeName="r" values="3.5;5;3.5" dur="3s" repeatCount="indefinite"/></circle>
+      <circle cx="180" cy="120" r="3.5" fill="#fb923c"/>
+      <circle cx="120" cy="230" r="3.5" fill="#f472b6"><animate attributeName="r" values="3.5;5;3.5" dur="4s" repeatCount="indefinite"/></circle>
+      <circle cx="260" cy="280" r="3.5" fill="#facc15"/>
+      <circle cx="380" cy="40" r="3" fill="#facc15"/>
+      <rect x="288" y="61" width="24" height="18" rx="2" stroke="#fb923c" stroke-opacity=".7" fill="none"/>
+      <circle cx="940" cy="50" r="3.5" fill="#f472b6"/>
+      <rect x="1048" y="101" width="24" height="18" rx="2" stroke="#f472b6" stroke-opacity=".7" fill="none"/>
+      <circle cx="1130" cy="60" r="3.5" fill="#fb923c"><animate attributeName="r" values="3.5;5;3.5" dur="3.5s" repeatCount="indefinite"/></circle>
+      <circle cx="1010" cy="230" r="3.5" fill="#facc15"/>
+      <circle cx="1140" cy="280" r="3.5" fill="#f472b6"/>
+      <circle cx="840" cy="290" r="3" fill="#facc15"/>
+      <circle cx="930" cy="250" r="3.5" fill="#fb923c"><animate attributeName="r" values="3.5;5;3.5" dur="5s" repeatCount="indefinite"/></circle>
+    </g>
+    <!-- text -->
+    <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+      <rect x="390" y="58" width="420" height="30" rx="15" fill="#e11d48" fill-opacity=".12" stroke="#e11d48" stroke-opacity=".6"/>
+      <text x="600" y="78" font-size="13" letter-spacing="2.5" fill="#f9a8d4">ICT-3107 · MBSTU · UML STUDY SITE</text>
+      <text x="600" y="155" font-size="60" font-weight="700" fill="url(#title)">Software Modelling Studio</text>
+      <text x="600" y="198" font-size="20" fill="#c2a99a">Theory · SVG drawings · Worked examples for 4 UML diagrams</text>
+      <text x="600" y="262" font-size="18" fill="#f8efe6" font-weight="600">Md Kobir Hosen  ·  IT24030</text>
+      <text x="600" y="290" font-size="14" fill="#fb923c">github.com/kobir079</text>
+    </g>
+  </g>
+</svg>
