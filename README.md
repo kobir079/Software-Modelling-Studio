@@ -1,4 +1,4 @@
-(https://github.com/user-attachments/files/35570031/README.2.md)
+
 <p align="center">
   <img src="banner.svg" alt="Software Modelling Studio by Md Kobir Hosen" width="100%">
 </p>
